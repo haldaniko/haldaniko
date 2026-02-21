@@ -22,34 +22,6 @@
 - 🌍 I speak English, Ukrainian, Russian and German. Currently learning Bulgarian and Arabic :)
 ---
 
-<h3> Educational plan 2025</h3>
-<h4>FreeCodeCamp Courses</h4>
-
-  - [x] Responsive Web Design<br>
-  - [x] JavaScript Algorithms and Data Structures<br> 
-  - [x] Scientific Computing with Python<br>
-  - [x] A2 English for Developers<br>
-  - [x] B1 English for Developers<br>
-
-<h4>FreeCodeCamp Full Stack Developer Curriculum</h4>
-
-  - [x] HTML<br>
-  - [x] CSS<br>
-  - [ ] JavaScript<br>
-  - [ ] Front End Libraries<br>
-  - [ ] Python<br>
-  - [ ] Relational Databases<br>
-
-<h4>Microsoft Certifications</h4>
-
-- [ ] Microsoft Certified: Azure AI Engineer Associate (AI-102)<br>
-
-<h4>Mate Academy Courses</h4>
-
-  - [ ] Front-end developer
-  ---
-
-
 <h3>Where to find me</h3>
 <p>
 <a href="mailto:halytskyi.work@gmail.com" target="_blank">
